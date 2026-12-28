@@ -2,7 +2,7 @@
 
 A grading tool for college lab work. Teachers mark experiments, assignments and mini projects against a rubric, and download each student's rubric sheet as a Word document.
 
-`Next.js` `MongoDB` `NextAuth` `Tailwind CSS`
+`Next.js` `React` `TypeScript` `Tailwind CSS` `Radix UI` `NextAuth` `Node.js` `Express` `MongoDB` `Mongoose` `JWT` `Docxtemplater` `SheetJS` `PapaParse`
 
 **[Demo](https://rubrics-one.vercel.app)**
 
