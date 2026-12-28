@@ -6,8 +6,6 @@ A grading tool for college lab work. Teachers mark experiments, assignments and 
 
 ![Marking a student](docs/screenshots/grade.webp)
 
-*Screenshots use invented students.*
-
 [What was built](#what-was-built) · [Tech stack and why](#tech-stack-and-why) · [Decisions](#decisions-worth-explaining) · [Limits](#limits) · [Run it](#run-it-locally)
 
 ## The problem
