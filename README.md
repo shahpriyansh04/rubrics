@@ -2,6 +2,8 @@
 
 A grading tool for college lab work. Teachers mark experiments, assignments and mini projects against a rubric, and download each student's rubric sheet as a Word document.
 
+`Next.js` `MongoDB` `NextAuth` `Tailwind CSS`
+
 **[Demo](https://rubrics-one.vercel.app)**
 
 ![Marking a student](docs/screenshots/grade.webp)
